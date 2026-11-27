@@ -1,0 +1,3 @@
+existing_role_names      = ["my-existing-role"]
+backend_bucket_name      = "aws-iam-mastery-tofu-state"
+identity_center_username = "alice"
