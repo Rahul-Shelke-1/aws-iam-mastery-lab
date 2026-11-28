@@ -16,6 +16,14 @@ provider "aws" {
   skip_metadata_api_check     = true
   skip_requesting_account_id  = true
 
+  default_tags {
+    tags = {
+      Environment = var.environment
+      Project = var.project_name
+      ManagedBy = var.managed_by
+    }
+  }
+
   # Pointing to your local Floci simulation endpoint
   endpoints {
     iam           = "http://localhost:4566"

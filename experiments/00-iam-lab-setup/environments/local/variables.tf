@@ -4,6 +4,26 @@ variable "aws_region" {
   default     = "ap-south-1"
 }
 
+variable "project_name" {
+  description = "Project name used for resource tagging."
+  type        = string
+  default     = "aws-iam-mastery-lab"
+}
+
+variable "environment" {
+  description = "Environment associated with this experiment."
+  type        = string
+  default     = "local"
+}
+
+variable "managed_by" {
+  description = "Experiment managed by whom."
+  type        = string
+  default     = "OpenTofu"
+}
+
+# iam user variables
+
 variable "iam_user_name" {
   description = "Name of the IAM user to create."
   type        = string
@@ -25,14 +45,10 @@ variable "iam_user_path" {
   default     = "/developers/"
 }
 
-variable "project_name" {
-  description = "Project name used for resource tagging."
-  type        = string
-  default     = "aws-iam-mastery-lab"
-}
+# s3 bucket variables
 
-variable "environment" {
-  description = "Environment associated with this experiment."
+variable "state_bucket_name" {
   type        = string
-  default     = "sandbox"
+  description = "Globally unique s3 bucket name for OpenTofu remote state"
+  default     = "aws-iam-mastry-tofu-state"
 }
