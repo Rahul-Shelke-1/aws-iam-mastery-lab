@@ -1,0 +1,2 @@
+aws_region           = "ap-south-1"
+aws_profile          = "terraform-sandbox-tofu-dev"
